@@ -25,7 +25,7 @@ This project uses both standard libraries and a few external ones.
 ### Install via pip
 ```bash
 pip install pandas schedule
-
+```
 # 🖼️ GUI Preview
 
 - 📝 **Input Category and Amount** → Click **Add Expense**  
@@ -41,3 +41,4 @@ Open your terminal or Command Prompt and run:
 ```bash
 python app.py
 ```
+
