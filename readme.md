@@ -31,4 +31,13 @@ pip install pandas schedule
 - 📝 **Input Category and Amount** → Click **Add Expense**  
 - 📋 **See your expenses in a table**  
 - 📂 **Click Export Report** to save data as CSV  
-- ⏰ **Click Start Scheduler** to automatically generate reports daily at 9 PM  
+- ⏰ **Click Start Scheduler** to automatically generate reports daily at 9 PM
+
+
+## 🚀 **How to Run**
+
+Open your terminal or Command Prompt and run:
+
+```bash
+python app.py
+```
