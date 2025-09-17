@@ -1,0 +1,6 @@
+sqlite3
+schedule
+tkinter
+pandas
+datetime
+threading
